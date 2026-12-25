@@ -15,11 +15,11 @@
 
 ```mermaid
 flowchart LR
-  REQ["Requirements<br/>(REQ-###)"] --> DES["ISTQB Test Design<br/>(EP · BVA · DT · ST)"]
-  DES --> AI["AI Draft<br/>(Human-Reviewed)"]
-  AI --> AUTO["Playwright &amp; API<br/>Automation"]
-  AUTO --> GATE["CI Quality Gates<br/>(Actions · Azure DevOps)"]
-  GATE --> TRACE["Traceability &amp;<br/>Deterministic Triage"]
+  REQ["Requirements (REQ-###)"] --> DES["ISTQB Design (EP · BVA · DT · ST)"]
+  DES --> AI["AI Draft (Human-Reviewed)"]
+  AI --> AUTO["Playwright & API Automation"]
+  AUTO --> GATE["CI Quality Gates (Actions · Azure)"]
+  GATE --> TRACE["Traceability & Deterministic Triage"]
 ```
 
 Every merge is backed by reproducible evidence — never by an LLM verdict.
