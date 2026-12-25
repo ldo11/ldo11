@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Luat Do — Senior SDET, AI-Augmented Quality Engineering">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f2f46"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="16" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="5" rx="2" fill="url(#accent)"/>
+
+  <!-- Subtle pipeline grid decoration -->
+  <g opacity="0.16" stroke="#38bdf8" stroke-width="1.5" fill="none">
+    <path d="M840 72 L910 72 L945 120 L1020 120 L1055 72 L1130 72"/>
+    <path d="M875 185 L955 185 L990 135 L1085 135 L1120 185"/>
+    <circle cx="840" cy="72" r="5" fill="#38bdf8"/>
+    <circle cx="910" cy="72" r="5" fill="#34d399"/>
+    <circle cx="945" cy="120" r="5" fill="#38bdf8"/>
+    <circle cx="1020" cy="120" r="5" fill="#34d399"/>
+    <circle cx="1055" cy="72" r="5" fill="#38bdf8"/>
+    <circle cx="1130" cy="72" r="5" fill="#34d399"/>
+    <circle cx="875" cy="185" r="5" fill="#34d399"/>
+    <circle cx="955" cy="185" r="5" fill="#38bdf8"/>
+    <circle cx="990" cy="135" r="5" fill="#34d399"/>
+    <circle cx="1085" cy="135" r="5" fill="#38bdf8"/>
+    <circle cx="1120" cy="185" r="5" fill="#34d399"/>
+  </g>
+
+  <!-- Main identity block -->
+  <text x="64" y="96" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#f8fafc" letter-spacing="-0.5">Luat Do</text>
+  <text x="64" y="142" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="url(#accent)">Senior SDET  ·  AI-Augmented Quality Engineering</text>
+  <text x="64" y="180" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#cbd5e1">13 years QA &amp; IT  ·  Finance &amp; Healthcare (HIPAA)  ·  ISTQB Advanced  ·  Waukee, IA · Remote US</text>
+
+  <!-- Principle pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#e2e8f0">
+    <rect x="64" y="208" width="166" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+    <text x="147" y="229" text-anchor="middle">AI Drafts &amp; Triages</text>
+
+    <rect x="242" y="208" width="176" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-width="1"/>
+    <text x="330" y="229" text-anchor="middle">Deterministic Tests</text>
+
+    <rect x="430" y="208" width="196" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+    <text x="528" y="229" text-anchor="middle">REQ → TC → Result</text>
+
+    <rect x="638" y="208" width="142" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-width="1"/>
+    <text x="709" y="229" text-anchor="middle">CI Quality Gates</text>
+  </g>
+</svg>
